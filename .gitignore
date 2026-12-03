@@ -1,0 +1,16 @@
+# Du lieu chay tren may (co so du lieu, cau hinh co mat khau, nhat ky)
+du_lieu/
+*.db
+cau_hinh.json
+nhat_ky_chay.txt
+
+# Python
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# Arduino / IDE
+.vscode/
+.idea/
